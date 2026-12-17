@@ -4,9 +4,9 @@
 
 ## English
 
-If clothing or other textures repeatedly switch colors or patterns in Vodka, try this launcher. You need a working Windows installation of Vodka. The two scripts do the same thing. Choose one language.
+If clothing or other textures repeatedly switch colors or patterns in Vodka, try this workaround. You need a working Windows installation of Vodka. Choose either the launcher script or the [manual launch](#manual-launch) option. Both apply the same setting.
 
-### How to use it
+### Launch with the script
 
 1. Save your game and close the game and all Vodka windows.
 2. [Download the ZIP](https://github.com/bears0/vodka-texture-fix/archive/refs/heads/main.zip) or select **Code → Download ZIP** on GitHub. In Windows, right-click the ZIP and choose **Extract All**.
@@ -15,7 +15,27 @@ If clothing or other textures repeatedly switch colors or patterns in Vodka, try
 
 You can also drag the folder containing both EXEs onto the extracted CMD. This lets you try the fix without copying anything into your Vodka folder.
 
-**Check the result.** Revisit a spot where the textures flickered. If Vodka updates and restarts, close it and launch it again with the CMD. You can keep your shader cache.
+### Manual launch
+
+You can apply the same fix without downloading or running a `.cmd` file. You don't need administrator rights.
+
+1. Save your game and close the game and all Vodka windows.
+2. In File Explorer, open the folder containing `vodka-launcher.exe`.
+3. Click the address bar, type `cmd`, and press **Enter** to open Command Prompt in that folder.
+4. Enter these commands in the same window, pressing **Enter** after each line.
+
+   ```bat
+   set LARP_PROMOTE_BINDINGS=0
+   vodka-launcher.exe
+   ```
+
+5. Select **Play** in Vodka. Once the launcher opens, you can close Command Prompt.
+
+Repeat these steps each time you want the fix. The setting applies only to that Command Prompt window and the programs it starts.
+
+### Check the result and undo the fix
+
+Revisit a spot where the textures flickered. If Vodka updates and restarts, close it and launch it again using your chosen method. You can keep your shader cache.
 
 **Undo.** Close the game and launcher, then open Vodka normally. You can delete the CMD at any time.
 
@@ -37,9 +57,9 @@ This checks the required files and the session setting. Only a visual test in th
 
 ## Español
 
-Si la ropa u otras texturas cambian de color o de diseño repetidamente en Vodka, prueba este ajuste. Necesitas una instalación de Vodka que funcione en Windows. Los dos archivos CMD hacen lo mismo. Elige uno según tu idioma.
+Si la ropa u otras texturas cambian de color o de diseño repetidamente en Vodka, prueba este ajuste. Necesitas una instalación de Vodka que funcione en Windows. Elige el archivo CMD o el [inicio manual](#inicio-manual). Ambos métodos aplican el mismo ajuste.
 
-### Cómo usarlo
+### Inicio con el archivo CMD
 
 1. Guarda la partida y cierra el juego y todas las ventanas de Vodka.
 2. [Descarga el ZIP](https://github.com/bears0/vodka-texture-fix/archive/refs/heads/main.zip) o selecciona **Code → Download ZIP** en GitHub. En Windows, haz clic con el botón derecho en el ZIP y elige **Extraer todo**.
@@ -48,7 +68,27 @@ Si la ropa u otras texturas cambian de color o de diseño repetidamente en Vodka
 
 También puedes arrastrar la carpeta que contiene los dos archivos EXE sobre el CMD que extrajiste. Así puedes probar el ajuste sin copiar nada en la carpeta de Vodka.
 
-**Comprueba el resultado.** Vuelve a un lugar donde las texturas parpadeaban. Si Vodka se actualiza y se reinicia, ciérralo y vuelve a abrirlo con el CMD. Puedes conservar la caché de sombreadores.
+### Inicio manual
+
+Puedes aplicar el mismo ajuste sin descargar ni ejecutar un archivo `.cmd`. No necesitas permisos de administrador.
+
+1. Guarda la partida y cierra el juego y todas las ventanas de Vodka.
+2. En el Explorador de archivos, abre la carpeta que contiene `vodka-launcher.exe`.
+3. Haz clic en la barra de direcciones, escribe `cmd` y pulsa **Intro** para abrir el símbolo del sistema en esa carpeta.
+4. Escribe estos comandos en la misma ventana y pulsa **Intro** después de cada línea.
+
+   ```bat
+   set LARP_PROMOTE_BINDINGS=0
+   vodka-launcher.exe
+   ```
+
+5. Pulsa **Jugar** (Play) en Vodka. Una vez abierto el lanzador, puedes cerrar el símbolo del sistema.
+
+Repite estos pasos cada vez que quieras aplicar el ajuste. El cambio solo afecta a esa ventana del símbolo del sistema y a los programas que inicies desde ella.
+
+### Cómo comprobar el resultado y deshacer el ajuste
+
+Vuelve a un lugar donde las texturas parpadeaban. Si Vodka se actualiza y se reinicia, ciérralo y vuelve a abrirlo con el método que elegiste. Puedes conservar la caché de sombreadores.
 
 **Para deshacer el ajuste**, cierra el juego y el lanzador y abre Vodka como de costumbre. Puedes eliminar el CMD cuando quieras.
 
