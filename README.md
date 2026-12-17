@@ -15,6 +15,21 @@ If clothing or other textures repeatedly switch colors or patterns in Vodka, try
 
 You can also drag the folder containing both EXEs onto the extracted CMD. This lets you try the fix without copying anything into your Vodka folder.
 
+### Create a desktop shortcut
+
+1. In the folder containing `vodka-launcher.exe` and `vodka.exe`, right-click the copy of `Start Vodka - Texture Fix.cmd` you placed there.
+2. Choose **Send to → Desktop (create shortcut)**. If you don’t see **Send to**, select **Show more options** first.
+3. Rename the desktop shortcut if you like. Leave the `.cmd` file in the Vodka folder so the shortcut keeps working.
+
+Use the new shortcut whenever you want the fix, then select **Play** in Vodka.
+
+#### Optional — Use the Vodka icon
+
+1. Right-click the new desktop shortcut and select **Properties**.
+2. On the **Shortcut** tab, select **Change Icon**.
+3. Select **Browse**, open `vodka-launcher.exe` in your Vodka folder, and choose the Vodka icon.
+4. Select **OK**, then **Apply → OK**. Leave the **Target** field pointing to the `.cmd` file.
+
 ### Manual launch
 
 You can apply the same fix without downloading or running a `.cmd` file. You don't need administrator rights.
@@ -67,6 +82,21 @@ Si la ropa u otras texturas cambian de color o de diseño repetidamente en Vodka
 4. Haz doble clic en el CMD y pulsa **Jugar** (Play) en Vodka. Usa el CMD cada vez que quieras aplicar el ajuste.
 
 También puedes arrastrar la carpeta que contiene los dos archivos EXE sobre el CMD que extrajiste. Así puedes probar el ajuste sin copiar nada en la carpeta de Vodka.
+
+### Crear un acceso directo en el escritorio
+
+1. En la carpeta que contiene `vodka-launcher.exe` y `vodka.exe`, haz clic con el botón derecho en la copia de `Iniciar Vodka - Ajuste de texturas.cmd` que guardaste allí.
+2. Elige **Enviar a → Escritorio (crear acceso directo)**. Si no ves **Enviar a**, selecciona primero **Mostrar más opciones**.
+3. Si quieres, cambia el nombre del acceso directo del escritorio. Deja el archivo `.cmd` en la carpeta de Vodka para que el acceso directo siga funcionando.
+
+Usa el nuevo acceso directo cada vez que quieras aplicar el ajuste y pulsa **Jugar** (Play) en Vodka.
+
+#### Opcional — Usar el icono de Vodka
+
+1. Haz clic con el botón derecho en el nuevo acceso directo del escritorio y selecciona **Propiedades**.
+2. En la pestaña **Acceso directo**, selecciona **Cambiar icono**.
+3. Pulsa **Examinar**, abre `vodka-launcher.exe` en la carpeta de Vodka y elige el icono de Vodka.
+4. Pulsa **Aceptar** y luego **Aplicar → Aceptar**. Deja el campo **Destino** apuntando al archivo `.cmd`.
 
 ### Inicio manual
 
